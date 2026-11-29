@@ -9,4 +9,6 @@ jobs:
       - run: cargo test --workspace
       - run: cargo build --release
       - run: cc -Wall -Wextra -Werror examples/c_abi_probe.c -Iinclude -Ltarget/release -laxiom_ffi -Wl,-rpath,"$PWD/target/release" -o target/release/c_abi_probe && ./target/release/c_abi_probe
+      - run: cc -Wall -Wextra -Werror examples/pjrt_probe.c -Iinclude -Ltarget/release -laxiom_pjrt -Wl,-rpath,"$PWD/target/release" -o target/release/pjrt_probe && ./target/release/pjrt_probe
       - run: python3 bridge/stablehlo_to_axiom.py examples/mlp_int8_coral.mlir coral
+      - run: python3 benchmarks/edge_suite.py

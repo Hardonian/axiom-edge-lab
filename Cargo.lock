@@ -23,5 +23,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "axiom-pjrt"
+version = "0.1.0"
+dependencies = [
+ "axiom-core",
+ "axiom-proof",
+]
+
+[[package]]
 name = "axiom-proof"
 version = "0.1.0"
