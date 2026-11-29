@@ -1,0 +1,12 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - run: cargo test --workspace
+      - run: cargo build --release
+      - run: cc -Wall -Wextra -Werror examples/c_abi_probe.c -Iinclude -Ltarget/release -laxiom_ffi -Wl,-rpath,"$PWD/target/release" -o target/release/c_abi_probe && ./target/release/c_abi_probe
+      - run: python3 bridge/stablehlo_to_axiom.py examples/mlp_int8_coral.mlir coral

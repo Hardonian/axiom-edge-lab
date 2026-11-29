@@ -1,0 +1,12 @@
+[package]
+name = "axiom-cli"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "axiom-lab"
+path = "src/main.rs"
+
+[dependencies]
+axiom-core = { path = "../axiom-core" }
+axiom-proof = { path = "../axiom-proof" }

@@ -1,0 +1,3 @@
+[workspace]
+members = ["crates/axiom-core", "crates/axiom-proof", "crates/axiom-cli", "crates/axiom-ffi"]
+resolver = "2"
