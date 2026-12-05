@@ -11,7 +11,10 @@ pub struct TargetProfile {
 
 pub const TARGET_CORAL_EDGETPU: TargetProfile = TargetProfile { name: "coral-edgetpu", sram_bytes: 8 * 1024 * 1024, dma_align: 64 };
 pub const TARGET_AMD_XDNA2: TargetProfile = TargetProfile { name: "amd-xdna2", sram_bytes: 16 * 1024 * 1024, dma_align: 128 };
+#[cfg(target_pointer_width = "64")]
 pub const TARGET_CLOUD_TPU: TargetProfile = TargetProfile { name: "cloud-tpu", sram_bytes: 16 * 1024 * 1024 * 1024, dma_align: 128 };
+#[cfg(not(target_pointer_width = "64"))]
+pub const TARGET_CLOUD_TPU: TargetProfile = TargetProfile { name: "cloud-tpu", sram_bytes: usize::MAX, dma_align: 128 };
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub struct TensorSpec { pub id: u32, pub size: usize, pub align: usize, pub birth: u32, pub death: u32 }
