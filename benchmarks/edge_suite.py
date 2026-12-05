@@ -2,7 +2,7 @@
 import json, subprocess, sys
 from pathlib import Path
 
-BIN = Path.home() / "projects/axiom-edge-lab/target/release/axiom-lab"
+BIN = Path(__file__).resolve().parents[1] / "target/release/axiom-lab"
 MEM = Path.home() / "bin/mem"
 
 def gen_workload(name: str):

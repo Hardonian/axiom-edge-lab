@@ -2,7 +2,7 @@
 import json, os, subprocess, sys
 from pathlib import Path
 
-BIN = Path.home() / "projects/axiom-edge-lab/target/release/axiom-lab"
+BIN = Path(__file__).resolve().parents[1] / "target/release/axiom-lab"
 MEM = Path.home() / "bin/mem"
 
 def synthetic_transformer_block(layers=8, hidden_bytes=512 * 1024):
