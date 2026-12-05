@@ -6,6 +6,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@stable
+      - run: python3 -m unittest discover -s tests -v
       - run: cargo test --workspace
       - run: cargo build --release
       - run: cc -Wall -Wextra -Werror examples/c_abi_probe.c -Iinclude -Ltarget/release -laxiom_ffi -Wl,-rpath,"$PWD/target/release" -o target/release/c_abi_probe && ./target/release/c_abi_probe

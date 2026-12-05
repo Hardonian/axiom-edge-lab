@@ -2,7 +2,7 @@
 import json, math, re, subprocess, sys
 from pathlib import Path
 
-BIN = Path.home() / "projects/axiom-edge-lab/target/release/axiom-lab"
+BIN = Path(__file__).resolve().parents[1] / "target/release/axiom-lab"
 DTYPE_BYTES = {
     "i1": 1, "i8": 1, "ui8": 1, "f8E4M3FN": 1, "f8E5M2": 1,
     "i16": 2, "ui16": 2, "f16": 2, "bf16": 2,
