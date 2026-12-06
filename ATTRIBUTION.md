@@ -1,0 +1,2 @@
+- **Turso ()** — MIT: Rust-native SQLite-compatible embedded database & edge CDC model.
+- **Rig ()** — MIT: Typed Rust agent & tool-calling trait patterns.
