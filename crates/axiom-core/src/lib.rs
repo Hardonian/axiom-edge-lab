@@ -156,3 +156,5 @@ mod tests {
         assert_eq!(sp.plan.verify(TARGET_CORAL_EDGETPU), Ok(()));
     }
 }
+
+pub mod v3;
