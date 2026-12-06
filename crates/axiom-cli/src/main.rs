@@ -3,6 +3,59 @@ use axiom_core::{plan_static_memory, plan_with_spill, TensorSpec, TARGET_AMD_XDN
 use axiom_proof::{to_hex, Sha256};
 
 fn main() {
+    // [v3.1.0-mcp] Zero-dep stdio Model Context Protocol (JSON-RPC 2.0) server
+    if std::env::args().any(|a| a == "--mcp") {
+        use std::io::{BufRead, Write};
+        use axiom_core::v3::{
+            AllocationSlotV3, TensorIntervalV3, MAX_TENSORS_V3,
+            V3_AMD_XDNA2, V3_CLOUD_TPU, V3_CORAL_EDGETPU, plan_liveness_v3,
+        };
+        let stdin = std::io::stdin();
+        let mut stdout = std::io::stdout();
+        for line in stdin.lock().lines().map_while(Result::ok) {
+            let trimmed = line.trim();
+            if trimmed.is_empty() { continue; }
+            let id = trimmed.find("\"id\":").map(|i| {
+                let s: String = trimmed[i+5..].trim_start().chars().take_while(|c| c.is_ascii_digit()).collect();
+                if s.is_empty() { "1".to_string() } else { s }
+            }).unwrap_or_else(|| "1".to_string());
+
+            let resp = if trimmed.contains("\"initialize\"") {
+                format!("{{\"jsonrpc\":\"2.0\",\"id\":{},\"result\":{{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{{\"tools\":{{}}}},\"serverInfo\":{{\"name\":\"axiom-edge-lab\",\"version\":\"3.1.0\"}}}}}}", id)
+            } else if trimmed.contains("\"tools/list\"") {
+                format!("{{\"jsonrpc\":\"2.0\",\"id\":{},\"result\":{{\"tools\":[{{\"name\":\"plan_liveness_v3\",\"description\":\"Deterministic no_std SRAM liveness allocator & FNV-1a proof engine\",\"inputSchema\":{{\"type\":\"object\",\"properties\":{{\"target\":{{\"type\":\"string\"}},\"bytes\":{{\"type\":\"array\",\"items\":{{\"type\":\"integer\"}}}}}}}}}}]}}}}", id)
+            } else if trimmed.contains("\"tools/call\"") {
+                let target_name = if trimmed.contains("amd-xdna2") { "amd-xdna2" } else if trimmed.contains("cloud-tpu") { "cloud-tpu" } else { "coral-edgetpu" };
+                let target = match target_name { "amd-xdna2" => V3_AMD_XDNA2, "cloud-tpu" => V3_CLOUD_TPU, _ => V3_CORAL_EDGETPU };
+                let mut intervals = [TensorIntervalV3 { id: 0, size_bytes: 0, birth_step: 0, death_step: 0 }; MAX_TENSORS_V3];
+                let mut count = 0usize;
+                if let Some(bpos) = trimmed.find("\"bytes\":") {
+                    let after = &trimmed[bpos+8..];
+                    if let (Some(l), Some(r)) = (after.find("["), after.find("]")) {
+                        for tok in after[l+1..r].split(",") {
+                            if let Ok(sz) = tok.trim().parse::<u64>() {
+                                if count < MAX_TENSORS_V3 {
+                                    let step = count as u32;
+                                    intervals[count] = TensorIntervalV3 { id: step, size_bytes: sz, birth_step: step, death_step: step.saturating_add(1) };
+                                    count += 1;
+                                }
+                            }
+                        }
+                    }
+                }
+                let mut slots = [AllocationSlotV3::EMPTY; MAX_TENSORS_V3];
+                let rep = plan_liveness_v3(&intervals[..count], target, &mut slots);
+                format!("{{\"jsonrpc\":\"2.0\",\"id\":{},\"result\":{{\"content\":[{{\"type\":\"text\",\"text\":\"{{\\\"target\\\":\\\"{}\\\",\\\"tensors\\\":{},\\\"peak_sram_bytes\\\":{},\\\"spill_bytes\\\":{},\\\"reused_buffers\\\":{},\\\"fits_in_sram\\\":{},\\\"proof_fnv1a\\\":\\\"{:016x}\\\"}}\"}}]}}}}",
+                    id, target_name, rep.tensor_count, rep.peak_sram_bytes, rep.spill_bytes, rep.reused_buffers, rep.fits_in_sram, rep.proof_fnv1a)
+            } else {
+                continue;
+            };
+            let _ = writeln!(stdout, "{}", resp);
+            let _ = stdout.flush();
+        }
+        std::process::exit(0);
+    }
+
     // [v3.0.0] Native --from-json bridge invoking axiom_core::v3::plan_liveness_v3
     {
         let args: Vec<String> = std::env::args().collect();
