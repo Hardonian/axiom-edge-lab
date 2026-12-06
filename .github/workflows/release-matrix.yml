@@ -28,7 +28,7 @@ jobs:
           mkdir -p dist-native
           find target/${{ matrix.target }}/release -maxdepth 1 -type f -executable -exec cp {} dist-native/ \;
           tar -czf axiom-native-${{ matrix.target }}.tar.gz -C dist-native .
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: native-${{ matrix.target }}
           path: axiom-native-${{ matrix.target }}.tar.gz
@@ -42,7 +42,7 @@ jobs:
           targets: wasm32-unknown-unknown
       - run: cargo build --release --target wasm32-unknown-unknown
       - run: tar -czf axiom-wasm32.tar.gz -C target/wasm32-unknown-unknown/release .
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: wasm-pkg
           path: axiom-wasm32.tar.gz
@@ -59,7 +59,7 @@ jobs:
           npm install --no-save --no-audit --no-fund typescript @types/node && npx tsc -p tsconfig.json
           node --test dist/tests/sdk.test.js
           tar -czf ../../axiom-ts-sdk.tar.gz package.json dist
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: ts-sdk-pkg
           path: axiom-ts-sdk.tar.gz
