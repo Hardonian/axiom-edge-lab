@@ -1,0 +1,613 @@
+{
+  "worktree": "C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra",
+  "base": "e789d6bf5523d0b7fa2f7835ced25a7f2cb9b71f",
+  "setup": "git worktree add --detach C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra e789d6bf5523d0b7fa2f7835ced25a7f2cb9b71f",
+  "head": "7e290184302cffe5405cb68bc5ab0dd38570c6a2",
+  "branch": "feat/astra-63-matrix-parity",
+  "concurrent_activity": "External process switched to feat/astra-63-matrix-parity and recorded 85b24d8 then replacement 7e29018. Remote tracking reflog reports update by push for both. No commit, push or rollback by this agent.",
+  "externally_committed": [
+    ".github/workflows/release-matrix.yml",
+    ".gitignore",
+    "crates/axiom-core/src/lib.rs",
+    "crates/axiom-core/src/v3.rs",
+    "crates/axiom-core/tests/width.rs",
+    "crates/axiom-ffi/src/lib.rs",
+    "crates/axiom-proof/src/lib.rs",
+    "scripts/run_wasm_test.mjs",
+    "scripts/verify_parity.mjs",
+    "sdk/ts/package-lock.json",
+    "sdk/ts/package.json",
+    "sdk/ts/tsconfig.json"
+  ],
+  "changed_files": [
+    ".astra/audit.py",
+    ".astra/receipt.json",
+    ".github/workflows/release-matrix.yml",
+    ".gitignore",
+    "crates/axiom-core/src/lib.rs",
+    "crates/axiom-core/src/v3.rs",
+    "crates/axiom-core/tests/width.rs",
+    "crates/axiom-ffi/src/lib.rs",
+    "crates/axiom-proof/src/lib.rs",
+    "scripts/run_wasm_test.mjs",
+    "scripts/verify_parity.mjs",
+    "sdk/ts/package-lock.json",
+    "sdk/ts/package.json",
+    "sdk/ts/tsconfig.json"
+  ],
+  "sha256": {
+    ".astra/audit.py": "e4c9d3e83f9640341a5b1528b61fa4e0986c199afac68c81cfa2a783b0da35ac",
+    ".github/workflows/release-matrix.yml": "174b8832f9cfc09c5c0a34ca25c020994061b3e73b2eb86ee87a4756c7b37597",
+    ".gitignore": "0b3ecd546219fb3a757425ca049f92c49b97a78f4f4eb4321301daa147c7cd7d",
+    "crates/axiom-core/src/lib.rs": "da7e6b183bb8d8977830ffcb5b7a53cdb8356707c732c1113945274223e942d4",
+    "crates/axiom-core/src/v3.rs": "6e9049f939a05ed8409817eb528e6c70a9aa5d552328bc2b0a3a2c30842dbe99",
+    "crates/axiom-core/tests/width.rs": "8d041ee608e6e62e1b5b20474e314cccf1a986d7453e1af1b8bf831e2a96e6a0",
+    "crates/axiom-ffi/src/lib.rs": "9a7f352344feb74a4e48bfbceab4ce7cec0c5c8b01a4a25fceaa932aa4a88c08",
+    "crates/axiom-proof/src/lib.rs": "b81b7284ceb999fc4d5d6d19f9f3d020914f474d2443c98979d78c89ffa255ae",
+    "scripts/run_wasm_test.mjs": "237d2d5451c8981bfd482a14f5e270daaae4c698c48235295b0937f859da507a",
+    "scripts/verify_parity.mjs": "c2b3fa174fd9481310fe26861a0ec13e149173d59b900e4922ca5f68a7ae36b8",
+    "sdk/ts/package-lock.json": "8a1bebb5c2ac1f0cda855fdd72b183546db832fe19dedc6523dc5171df1b544f",
+    "sdk/ts/package.json": "6f27823f8eb2f243c06dfb81351dbd026f29d7dbeee85c753c36c0c17bf4b684",
+    "sdk/ts/tsconfig.json": "5e37a81ddd5539cde3a41ec70225dbdb611f3aedfb83f52da53b432ecc7d4c59"
+  },
+  "baseline": {
+    "check": {
+      "status": "pass"
+    },
+    "rust_tests": {
+      "status": "pass",
+      "passed": 6,
+      "failed": 0
+    },
+    "clippy": {
+      "status": "fail",
+      "errors": 3
+    },
+    "width_regressions": {
+      "status": "fail",
+      "passed": 1,
+      "failed": 4
+    },
+    "wasm_check": {
+      "status": "pass"
+    },
+    "wasm_release": {
+      "status": "pass"
+    },
+    "wasm_core": {
+      "status": "pass"
+    },
+    "wasm_width": {
+      "status": "fail",
+      "run": "boundary-wasm-runner"
+    },
+    "ts_no_emit": {
+      "status": "pass",
+      "strict": true,
+      "noImplicitAny": true,
+      "strictNullChecks": "implied by strict",
+      "node_types": "26.6.12 extraneous",
+      "typescript": "7.1.2"
+    },
+    "ts_node_test": {
+      "status": "pass",
+      "passed": 3,
+      "failed": 0
+    },
+    "parity": {
+      "status": "fail",
+      "profiles_verified": 0
+    },
+    "actionlint": {
+      "status": "pass"
+    },
+    "workflow_audit": {
+      "status": "fail",
+      "checks": {
+        "linux": true,
+        "native": true,
+        "native-check-clippy": false,
+        "wasm-build": true,
+        "wasm-tests": false,
+        "sdk-tests": true,
+        "sdk-noEmit": false,
+        "locked-installs": false,
+        "parity": true,
+        "publish-dependencies": true,
+        "secret-scan": false
+      }
+    },
+    "linux_x86_64": {
+      "status": "skipped"
+    },
+    "linux_arm64": {
+      "status": "skipped"
+    }
+  },
+  "final": {
+    "check": {
+      "status": "pass"
+    },
+    "rust_tests": {
+      "status": "pass",
+      "passed": 11,
+      "failed": 0
+    },
+    "clippy": {
+      "status": "pass",
+      "errors": 0
+    },
+    "width_regressions": {
+      "status": "pass",
+      "passed": 5,
+      "failed": 0
+    },
+    "wasm_check": {
+      "status": "pass"
+    },
+    "wasm_release": {
+      "status": "pass"
+    },
+    "wasm_core": {
+      "status": "pass"
+    },
+    "wasm_width": {
+      "status": "pass",
+      "run": "final-wasm-runner"
+    },
+    "ts_no_emit": {
+      "status": "pass",
+      "strict": true,
+      "noImplicitAny": true,
+      "strictNullChecks": "explicit",
+      "node_types": "22.20.8",
+      "typescript": "7.1.2"
+    },
+    "ts_node_test": {
+      "status": "pass",
+      "passed": 3,
+      "failed": 0
+    },
+    "parity": {
+      "status": "pass",
+      "profiles_verified": 3
+    },
+    "actionlint": {
+      "status": "pass"
+    },
+    "workflow_audit": {
+      "status": "pass",
+      "checks": {
+        "linux": true,
+        "native": true,
+        "native-check-clippy": true,
+        "wasm-build": true,
+        "wasm-tests": true,
+        "sdk-tests": true,
+        "sdk-noEmit": true,
+        "locked-installs": true,
+        "parity": true,
+        "publish-dependencies": true,
+        "secret-scan": true
+      }
+    },
+    "linux_x86_64": {
+      "status": "skipped"
+    },
+    "linux_arm64": {
+      "status": "skipped"
+    }
+  },
+  "host": "Windows x86_64, rustc 1.100.1, node 26.15.1, npm 11.21.3. Additional Node 22.24.0 runs via npx.",
+  "notes": [
+    "Baseline workspace run preceded addition of five tests. Separate width and boundary runs used original implementation. Baseline probe assumed a nonexistent deps directory and first Cargo runner used repository-relative path from crate cwd. Corrected runner isolated an alignment overflow trap.",
+    "Verified bugs: alignment and inclusive lifetime overflow, verifier accepted overflow at usize::MAX, saturated numerator undercounted ceil by one (Coral 2199023255551 vs 2199023255552). Checked alignment and end, widened lifetime before +1 and used div_ceil on existing saturated total. No profile, spill tie-break, receipt schema or proof algorithm change.",
+    "Gitleaks scanned 22 commits reachable locally, not uncommitted changes. Separate Hardonian enterprise audit uses SPDX check before secret scan. 11 tracked files lacked SPDX markers at baseline. Enterprise workflow unchanged.",
+    "Release audit is static. Linux targets absent from rustup. GitHub-hosted packaging, tag publication, Termux and external Gemini 4 Neon review not executed. No runtime dependencies added. SDK toolchain is development-only.",
+    "Outputs captured as UTF-8 combined stdout and stderr with original line endings. Timings are wall seconds when available. Setup-lock used a clean copy of sdk/ts/package.json in .astra/lock. Intermediate files archived in ignored target/astra-evidence."
+  ],
+  "commands": {
+    "baseline-actionlint": {
+      "command": "go run github.com/rhysd/actionlint/cmd/actionlint@v1.7.9 .github/workflows/release-matrix.yml",
+      "cwd": ".",
+      "exit": 0,
+      "combined_output": "go: downloading github.com/rhysd/actionlint v1.7.9\ngo: downloading golang.org/x/sync v0.18.0\ngo: downloading github.com/bmatcuk/doublestar/v4 v4.9.1\ngo: downloading golang.org/x/sys v0.38.0\ngo: downloading github.com/mattn/go-runewidth v0.0.17\n",
+      "status": "pass"
+    },
+    "baseline-audit": {
+      "command": "python .astra/audit.py baseline",
+      "cwd": ".",
+      "exit": 1,
+      "combined_output": "{\r\n  \"linux\": true,\r\n  \"native\": true,\r\n  \"native-check-clippy\": false,\r\n  \"wasm-build\": true,\r\n  \"wasm-tests\": false,\r\n  \"sdk-tests\": true,\r\n  \"sdk-noEmit\": false,\r\n  \"locked-installs\": false,\r\n  \"parity\": true,\r\n  \"publish-dependencies\": true,\r\n  \"secret-scan\": false\r\n}\r\n",
+      "status": "fail"
+    },
+    "baseline-parity-0": {
+      "command": "cargo build --release -p axiom-cli",
+      "cwd": ".",
+      "exit": 0,
+      "seconds": 0.843,
+      "combined_output": "   Compiling axiom-core v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-core)\n   Compiling axiom-proof v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-proof)\n   Compiling axiom-cli v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-cli)\n    Finished `release` profile [optimized] target(s) in 0.80s\n",
+      "status": "pass"
+    },
+    "baseline-parity-1": {
+      "command": "node scripts/verify_parity.mjs",
+      "cwd": ".",
+      "exit": 1,
+      "seconds": 0.047,
+      "combined_output": "node:internal/child_process:1176\r\n    result.error = new ErrnoException(result.error, 'spawnSync ' + options.file);\r\n                   ^\r\n\r\n<ref *1> Error: spawnSync target/release/axiom-cli ENOENT\r\n    at Object.spawnSync (node:internal/child_process:1176:20)\r\n    at spawnSync (node:child_process:1010:24)\r\n    at execFileSync (node:child_process:1053:15)\r\n    at file:///C:/Users/scott/GitHub/axiom-edge-lab-astra/scripts/verify_parity.mjs:20:15\r\n    at #evaluateSync (node:internal/modules/esm/module_job:702:24)\r\n    at ModuleJobSync.runSync (node:internal/modules/esm/module_job:717:43)\r\n    at node:internal/modules/esm/loader:383:11\r\n    at TracingChannel.traceSync (node:diagnostics_channel:557:14)\r\n    at ModuleLoader.importForEntryPoint (node:internal/modules/esm/loader:372:21)\r\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:184:34) {\r\n  errno: -4058,\r\n  code: 'ENOENT',\r\n  syscall: 'spawnSync target/release/axiom-cli',\r\n  path: 'target/release/axiom-cli',\r\n  spawnargs: [ '--from-json', '-', '--target', 'coral-edgetpu' ],\r\n  error: [Circular *1],\r\n  status: null,\r\n  signal: null,\r\n  output: null,\r\n  pid: 0,\r\n  stdout: undefined,\r\n  stderr: undefined\r\n}\r\n\r\nNode.js v26.15.1\r\n",
+      "status": "fail"
+    },
+    "baseline-probe": {
+      "command": "node .astra/probe.mjs",
+      "cwd": ".",
+      "exit": 1,
+      "combined_output": "node:fs:1963\r\n  const result = binding.readdir(\r\n                         ^\r\n\r\nError: ENOENT: no such file or directory, scandir 'C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\target\\wasm32-unknown-unknown\\debug\\deps'\r\n    at Object.readdirSync (node:fs:1963:26)\r\n    at file:///C:/Users/scott/GitHub/axiom-edge-lab-astra/.astra/probe.mjs:2:23\r\n    at ModuleJobSync.run (node:internal/modules/esm/module_job:679:46)\r\n    at node:internal/modules/run_main:199:19\r\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:105:5) {\r\n  errno: -4058,\r\n  code: 'ENOENT',\r\n  syscall: 'scandir',\r\n  path: 'C:\\\\Users\\\\scott\\\\GitHub\\\\axiom-edge-lab-astra\\\\target\\\\wasm32-unknown-unknown\\\\debug\\\\deps'\r\n}\r\n\r\nNode.js v26.15.1\r\n",
+      "status": "fail"
+    },
+    "baseline-rust-0": {
+      "command": "cargo check --workspace",
+      "cwd": ".",
+      "exit": 0,
+      "seconds": 0.469,
+      "combined_output": "    Checking axiom-core v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-core)\n    Checking axiom-proof v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-proof)\n    Checking axiom-cli v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-cli)\n    Checking axiom-ffi v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-ffi)\n    Checking axiom-pjrt v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-pjrt)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.42s\n",
+      "status": "pass"
+    },
+    "baseline-rust-1": {
+      "command": "cargo test --workspace",
+      "cwd": ".",
+      "exit": 0,
+      "seconds": 2.969,
+      "combined_output": "   Compiling axiom-core v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-core)\n   Compiling axiom-proof v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-proof)\n   Compiling axiom-ffi v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-ffi)\n   Compiling axiom-pjrt v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-pjrt)\n   Compiling axiom-cli v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-cli)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.75s\n     Running unittests src\\main.rs (target\\debug\\build\\axiom-cli/c3d4061af23929c3\\out\\axiom_lab-c3d4061af23929c3.exe)\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n     Running unittests src\\lib.rs (target\\debug\\build\\axiom-core/6e3c86672a8201b3\\out\\axiom_core-6e3c86672a8201b3.exe)\n\nrunning 5 tests\ntest tests::reuses_non_overlapping_buffers_and_verifies ... ok\ntest tests::spills_oversized_tensors_to_fit_coral_sram ... ok\ntest v3::tests::v3_reuses_non_overlapping_buffers_with_zero_spill ... ok\ntest v3::tests::v3_cloud_tpu_handles_16gib_on_32bit_and_64bit ... ok\ntest v3::tests::v3_spills_overlapping_tensors_exceeding_coral_sram ... ok\n\ntest result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n     Running unittests src\\lib.rs (target\\debug\\build\\axiom-ffi/fd1066336249ec6f\\out\\axiom_ffi-fd1066336249ec6f.exe)\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n     Running unittests src\\lib.rs (target\\debug\\build\\axiom-pjrt/be20b602d435ac50\\out\\axiom_pjrt-be20b602d435ac50.exe)\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n     Running unittests src\\lib.rs (target\\debug\\build\\axiom-proof/9ae2b41859ac9d97\\out\\axiom_proof-9ae2b41859ac9d97.exe)\n\nrunning 1 test\ntest tests::matches_nist_abc_vector ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n   Doc-tests axiom_core\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n   Doc-tests axiom_ffi\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n   Doc-tests axiom_pjrt\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n   Doc-tests axiom_proof\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n",
+      "status": "pass"
+    },
+    "baseline-rust-2": {
+      "command": "cargo clippy --workspace --all-targets -- -D warnings",
+      "cwd": ".",
+      "exit": 101,
+      "seconds": 0.625,
+      "combined_output": "    Checking axiom-proof v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-proof)\n    Checking axiom-core v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-core)\nerror: you should consider adding a `Default` implementation for `Sha256`\n   --> crates\\axiom-proof\\src\\lib.rs:22:5\n    |\n 22 | /     pub const fn new() -> Self {\n 23 | |         Self {\n 24 | |             state: [\n 25 | |                 0x6a09e667, 0xbb67ae85, 0x3c6ef372, 0xa54ff53a,\n...   |\n 32 | |     }\n    | |_____^\n    |\n    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#new_without_default\n    = note: `-D clippy::new-without-default` implied by `-D warnings`\n    = help: to override `-D warnings` add `#[allow(clippy::new_without_default)]`\nhelp: try adding this\n    |\n 95 ~ }\n 96 + \n 97 + impl Default for Sha256 {\n 98 +     fn default() -> Self {\n 99 +         Self::new()\n100 +     }\n101 + }\n    |\n\nerror: could not compile `axiom-proof` (lib) due to 1 previous error\nwarning: build failed, waiting for other jobs to finish...\nerror: the loop variable `i` is used to index `active`\n   --> crates\\axiom-core\\src\\lib.rs:115:26\n    |\n115 |                 for i in 0..active_len {\n    |                          ^^^^^^^^^^^^^\n    |\nnote: for this index operation\n   --> crates\\axiom-core\\src\\lib.rs:116:79\n    |\n116 |                     let cost = (active[i].size as u128) * ((active[i].death - active[i].birth + 1) as u128);\n    |                                                                               ^^^^^^^^^\n    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#needless_range_loop\n    = note: `-D clippy::needless-range-loop` implied by `-D warnings`\n    = help: to override `-D warnings` add `#[allow(clippy::needless_range_loop)]`\nhelp: consider using an iterator and `.enumerate()`\n    |\n115 -                 for i in 0..active_len {\n115 +                 for (i, <item>) in active.iter().enumerate().take(active_len) {\n    |\n\nerror: this `if` has identical blocks\n   --> crates\\axiom-core\\src\\v3.rs:172:72\n    |\n172 |       let min_partitions = if target.sram_bytes == 0 || naive_total == 0 {\n    |  ________________________________________________________________________^\n173 | |         1\n174 | |     } else if spill_bytes == 0 {\n    | |_____^\n    |\nnote: same as this\n   --> crates\\axiom-core\\src\\v3.rs:174:32\n    |\n174 |       } else if spill_bytes == 0 {\n    |  ________________________________^\n175 | |         1\n176 | |     } else {\n    | |_____^\n    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#if_same_then_else\n    = note: `-D clippy::if-same-then-else` implied by `-D warnings`\n    = help: to override `-D warnings` add `#[allow(clippy::if_same_then_else)]`\n\nerror: could not compile `axiom-core` (lib) due to 2 previous errors\nerror: could not compile `axiom-proof` (lib test) due to 1 previous error\nerror: could not compile `axiom-core` (lib test) due to 2 previous errors\n",
+      "status": "fail"
+    },
+    "baseline-rust-3": {
+      "command": "cargo check --workspace --target wasm32-unknown-unknown",
+      "cwd": ".",
+      "exit": 0,
+      "seconds": 0.578,
+      "combined_output": "    Checking axiom-proof v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-proof)\n    Checking axiom-core v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-core)\n    Checking axiom-pjrt v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-pjrt)\n    Checking axiom-cli v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-cli)\n    Checking axiom-ffi v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-ffi)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.54s\n",
+      "status": "pass"
+    },
+    "baseline-rust-4": {
+      "command": "cargo build --release --target wasm32-unknown-unknown",
+      "cwd": ".",
+      "exit": 0,
+      "seconds": 1.156,
+      "combined_output": "   Compiling axiom-core v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-core)\n   Compiling axiom-proof v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-proof)\n   Compiling axiom-ffi v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-ffi)\n   Compiling axiom-cli v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-cli)\n   Compiling axiom-pjrt v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-pjrt)\n    Finished `release` profile [optimized] target(s) in 1.09s\n",
+      "status": "pass"
+    },
+    "baseline-ts-0": {
+      "command": "npm.cmd install --no-save --no-audit --no-fund typescript @types/node",
+      "cwd": "sdk/ts",
+      "exit": 0,
+      "seconds": 4.125,
+      "combined_output": "\nadded 4 packages in 3s\nnpm notice\nnpm notice New major version of npm available! 11.21.3 -> 12.2.3\nnpm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3\nnpm notice To update run: npm install -g npm@12.2.3\nnpm notice\n",
+      "status": "pass"
+    },
+    "baseline-ts-1": {
+      "command": "npm.cmd ls @types/node typescript",
+      "cwd": "sdk/ts",
+      "exit": 0,
+      "seconds": 0.781,
+      "combined_output": "@hardonian/axiom-edge-sdk@3.0.0 C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\sdk\\ts\n├── @types/node@26.6.12 extraneous\n└── typescript@7.1.2 extraneous\n\n",
+      "status": "pass"
+    },
+    "baseline-ts-2": {
+      "command": "npx.cmd --no-install tsc --showConfig",
+      "cwd": "sdk/ts",
+      "exit": 0,
+      "seconds": 0.969,
+      "combined_output": "{\n    \"compilerOptions\": {\n        \"declaration\": true,\n        \"exactOptionalPropertyTypes\": true,\n        \"module\": \"nodenext\",\n        \"moduleResolution\": \"nodenext\",\n        \"noImplicitAny\": true,\n        \"noUncheckedIndexedAccess\": true,\n        \"outDir\": \"./dist\",\n        \"skipLibCheck\": true,\n        \"strict\": true,\n        \"target\": \"es2022\",\n        \"types\": [\n            \"node\"\n        ],\n        \"moduleDetection\": \"force\"\n    },\n    \"files\": [\n        \"./src/index.ts\",\n        \"./src/planner.ts\",\n        \"./src/types.ts\",\n        \"./tests/sdk.test.ts\"\n    ],\n    \"include\": [\n        \"src/**/*.ts\",\n        \"tests/**/*.ts\"\n    ],\n    \"exclude\": [\n        \"C:/Users/scott/GitHub/axiom-edge-lab-astra/sdk/ts/dist\"\n    ]\n}",
+      "status": "pass"
+    },
+    "baseline-ts-3": {
+      "command": "npx.cmd --no-install tsc --noEmit",
+      "cwd": "sdk/ts",
+      "exit": 0,
+      "seconds": 0.859,
+      "combined_output": "",
+      "status": "pass"
+    },
+    "baseline-ts-4": {
+      "command": "npx.cmd --no-install tsc -p tsconfig.json",
+      "cwd": "sdk/ts",
+      "exit": 0,
+      "seconds": 0.844,
+      "combined_output": "",
+      "status": "pass"
+    },
+    "baseline-ts-5": {
+      "command": "node --test dist/tests/sdk.test.js",
+      "cwd": "sdk/ts",
+      "exit": 0,
+      "seconds": 0.109,
+      "combined_output": "✔ reuses non-overlapping buffers on coral-edgetpu with zero spill (0.5858ms)\n✔ spills overlapping tensors exceeding coral-edgetpu 8 MiB SRAM (0.0666ms)\n✔ validates DMA alignment and receipt guard (0.0845ms)\nℹ tests 3\nℹ suites 0\nℹ pass 3\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 58.3267\n",
+      "status": "pass"
+    },
+    "baseline-wasm-runner": {
+      "command": "cargo test -p axiom-core --target wasm32-unknown-unknown --tests",
+      "env": {
+        "CARGO_TARGET_WASM32_UNKNOWN_UNKNOWN_RUNNER": "node scripts/run_wasm_test.mjs"
+      },
+      "cwd": ".",
+      "exit": 1,
+      "combined_output": "    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.02s\n     Running unittests src\\lib.rs (target\\wasm32-unknown-unknown\\debug\\build\\axiom-core/bcf702ca6b5f9482\\out\\axiom_core-bcf702ca6b5f9482.wasm)\nnode:internal/modules/cjs/loader:1607\r\n  throw err;\r\n  ^\r\n\r\nError: Cannot find module 'C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-core\\scripts\\run_wasm_test.mjs'\r\n    at Module._resolveFilename (node:internal/modules/cjs/loader:1603:15)\r\n    at wrapResolveFilename (node:internal/modules/cjs/loader:1145:27)\r\n    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1169:10)\r\n    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1196:12)\r\n    at Module._load (node:internal/modules/cjs/loader:1370:5)\r\n    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)\r\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)\r\n    at node:internal/main/run_main_module:33:47 {\r\n  code: 'MODULE_NOT_FOUND',\r\n  requireStack: []\r\n}\r\n\r\nNode.js v26.15.1\r\nerror: test failed, to rerun pass `-p axiom-core --lib`\n\nCaused by:\n  process didn't exit successfully: `node scripts/run_wasm_test.mjs C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\target\\wasm32-unknown-unknown\\debug\\build\\axiom-core/bcf702ca6b5f9482\\out\\axiom_core-bcf702ca6b5f9482.wasm` (exit code: 1)\nnote: test exited abnormally; to see the full output pass --no-capture to the harness.\n",
+      "status": "fail"
+    },
+    "baseline-wasm-tests": {
+      "command": "cargo test -p axiom-core --target wasm32-unknown-unknown --no-run --message-format=json",
+      "cwd": ".",
+      "exit": 0,
+      "combined_output": "   Compiling axiom-core v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-core)\n{\"reason\":\"compiler-artifact\",\"package_id\":\"path+file:///C:/Users/scott/GitHub/axiom-edge-lab-astra/crates/axiom-core#0.1.0\",\"manifest_path\":\"C:\\\\Users\\\\scott\\\\GitHub\\\\axiom-edge-lab-astra\\\\crates\\\\axiom-core\\\\Cargo.toml\",\"target\":{\"kind\":[\"lib\"],\"crate_types\":[\"lib\"],\"name\":\"axiom_core\",\"src_path\":\"C:\\\\Users\\\\scott\\\\GitHub\\\\axiom-edge-lab-astra\\\\crates\\\\axiom-core\\\\src\\\\lib.rs\",\"edition\":\"2021\",\"doc\":true,\"doctest\":true,\"test\":true},\"profile\":{\"opt_level\":\"0\",\"debuginfo\":2,\"debug_assertions\":true,\"overflow_checks\":true,\"test\":false},\"features\":[],\"filenames\":[\"C:\\\\Users\\\\scott\\\\GitHub\\\\axiom-edge-lab-astra\\\\target\\\\wasm32-unknown-unknown\\\\debug\\\\build\\\\axiom-core/ee374ace519b8a42\\\\out\\\\libaxiom_core-ee374ace519b8a42.rlib\",\"C:\\\\Users\\\\scott\\\\GitHub\\\\axiom-edge-lab-astra\\\\target\\\\wasm32-unknown-unknown\\\\debug\\\\build\\\\axiom-core/ee374ace519b8a42\\\\out\\\\libaxiom_core-ee374ace519b8a42.rmeta\"],\"executable\":null,\"fresh\":false}\n{\"reason\":\"compiler-artifact\",\"package_id\":\"path+file:///C:/Users/scott/GitHub/axiom-edge-lab-astra/crates/axiom-core#0.1.0\",\"manifest_path\":\"C:\\\\Users\\\\scott\\\\GitHub\\\\axiom-edge-lab-astra\\\\crates\\\\axiom-core\\\\Cargo.toml\",\"target\":{\"kind\":[\"lib\"],\"crate_types\":[\"lib\"],\"name\":\"axiom_core\",\"src_path\":\"C:\\\\Users\\\\scott\\\\GitHub\\\\axiom-edge-lab-astra\\\\crates\\\\axiom-core\\\\src\\\\lib.rs\",\"edition\":\"2021\",\"doc\":true,\"doctest\":true,\"test\":true},\"profile\":{\"opt_level\":\"0\",\"debuginfo\":2,\"debug_assertions\":true,\"overflow_checks\":true,\"test\":true},\"features\":[],\"filenames\":[\"C:\\\\Users\\\\scott\\\\GitHub\\\\axiom-edge-lab-astra\\\\target\\\\wasm32-unknown-unknown\\\\debug\\\\build\\\\axiom-core/bcf702ca6b5f9482\\\\out\\\\axiom_core-bcf702ca6b5f9482.wasm\"],\"executable\":\"C:\\\\Users\\\\scott\\\\GitHub\\\\axiom-edge-lab-astra\\\\target\\\\wasm32-unknown-unknown\\\\debug\\\\build\\\\axiom-core/bcf702ca6b5f9482\\\\out\\\\axiom_core-bcf702ca6b5f9482.wasm\",\"fresh\":false}\n{\"reason\":\"compiler-artifact\",\"package_id\":\"path+file:///C:/Users/scott/GitHub/axiom-edge-lab-astra/crates/axiom-core#0.1.0\",\"manifest_path\":\"C:\\\\Users\\\\scott\\\\GitHub\\\\axiom-edge-lab-astra\\\\crates\\\\axiom-core\\\\Cargo.toml\",\"target\":{\"kind\":[\"test\"],\"crate_types\":[\"bin\"],\"name\":\"width\",\"src_path\":\"C:\\\\Users\\\\scott\\\\GitHub\\\\axiom-edge-lab-astra\\\\crates\\\\axiom-core\\\\tests\\\\width.rs\",\"edition\":\"2021\",\"doc\":false,\"doctest\":false,\"test\":true},\"profile\":{\"opt_level\":\"0\",\"debuginfo\":2,\"debug_assertions\":true,\"overflow_checks\":true,\"test\":true},\"features\":[],\"filenames\":[\"C:\\\\Users\\\\scott\\\\GitHub\\\\axiom-edge-lab-astra\\\\target\\\\wasm32-unknown-unknown\\\\debug\\\\build\\\\axiom-core/46564f1703c21aa4\\\\out\\\\width-46564f1703c21aa4.wasm\"],\"executable\":\"C:\\\\Users\\\\scott\\\\GitHub\\\\axiom-edge-lab-astra\\\\target\\\\wasm32-unknown-unknown\\\\debug\\\\build\\\\axiom-core/46564f1703c21aa4\\\\out\\\\width-46564f1703c21aa4.wasm\",\"fresh\":false}\n{\"reason\":\"build-finished\",\"success\":true}\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.72s\n",
+      "status": "pass"
+    },
+    "baseline-width": {
+      "command": "cargo test -p axiom-core --test width",
+      "cwd": ".",
+      "exit": 101,
+      "combined_output": "   Compiling axiom-core v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-core)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.37s\n     Running tests\\width.rs (target\\debug\\build\\axiom-core/fa01e5051bbb731f\\out\\width-fa01e5051bbb731f.exe)\n\nrunning 5 tests\ntest cloud_budgets_follow_pointer_width ... ok\ntest spill_cost_counts_the_full_inclusive_lifetime ... FAILED\ntest verification_rejects_an_unrepresentable_end ... FAILED\ntest alignment_cannot_wrap_into_an_occupied_buffer ... FAILED\ntest partition_ceiling_for_large_aligned_sizes ... FAILED\n\nfailures:\n\n---- spill_cost_counts_the_full_inclusive_lifetime stdout ----\n\nthread 'spill_cost_counts_the_full_inclusive_lifetime' (10760) panicked at crates\\axiom-core\\src\\lib.rs:116:60:\nattempt to add with overflow\n\n---- verification_rejects_an_unrepresentable_end stdout ----\n\nthread 'verification_rejects_an_unrepresentable_end' (27300) panicked at crates\\axiom-core\\tests\\width.rs:46:5:\nassertion `left == right` failed\n  left: Ok(())\n right: Err(OutOfBounds(0))\n\n---- alignment_cannot_wrap_into_an_occupied_buffer stdout ----\n\nthread 'alignment_cannot_wrap_into_an_occupied_buffer' (27152) panicked at crates\\axiom-core\\src\\lib.rs:78:21:\nattempt to add with overflow\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n\n---- partition_ceiling_for_large_aligned_sizes stdout ----\n\nthread 'partition_ceiling_for_large_aligned_sizes' (17284) panicked at crates\\axiom-core\\tests\\width.rs:87:9:\nassertion `left == right` failed\n  left: 2199023255551\n right: 2199023255552\n\n\nfailures:\n    alignment_cannot_wrap_into_an_occupied_buffer\n    partition_ceiling_for_large_aligned_sizes\n    spill_cost_counts_the_full_inclusive_lifetime\n    verification_rejects_an_unrepresentable_end\n\ntest result: FAILED. 1 passed; 4 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\nerror: test failed, to rerun pass `-p axiom-core --test width`\n",
+      "status": "fail"
+    },
+    "boundary-wasm-runner": {
+      "command": "cargo test -p axiom-core --target wasm32-unknown-unknown --tests",
+      "env": {
+        "CARGO_TARGET_WASM32_UNKNOWN_UNKNOWN_RUNNER": "node ../../scripts/run_wasm_test.mjs"
+      },
+      "cwd": ".",
+      "exit": 1,
+      "combined_output": "    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.02s\n     Running unittests src\\lib.rs (target\\wasm32-unknown-unknown\\debug\\build\\axiom-core/bcf702ca6b5f9482\\out\\axiom_core-bcf702ca6b5f9482.wasm)\nC:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\target\\wasm32-unknown-unknown\\debug\\build\\axiom-core/bcf702ca6b5f9482\\out\\axiom_core-bcf702ca6b5f9482.wasm returned 0\n     Running tests\\width.rs (target\\wasm32-unknown-unknown\\debug\\build\\axiom-core/46564f1703c21aa4\\out\\width-46564f1703c21aa4.wasm)\nwasm://wasm/width-46564f1703c21aa4.wasm-00db601a:1\r\n\r\n\r\nRuntimeError: unreachable\r\n    at width-46564f1703c21aa4.wasm._RNvCs6dWlJzLIJ2Z_7___rustc12___rust_abort (wasm://wasm/width-46564f1703c21aa4.wasm-00db601a:wasm-function[410]:0x3331c)\r\n    at width-46564f1703c21aa4.wasm._RNvCs6dWlJzLIJ2Z_7___rustc18___rust_start_panic (wasm://wasm/width-46564f1703c21aa4.wasm-00db601a:wasm-function[506]:0x37733)\r\n    at width-46564f1703c21aa4.wasm._RNvCs6dWlJzLIJ2Z_7___rustc10rust_panic (wasm://wasm/width-46564f1703c21aa4.wasm-00db601a:wasm-function[406]:0x31d3d)\r\n    at width-46564f1703c21aa4.wasm._RNvNtCsdbbrUESbhuj_3std9panicking15panic_with_hook (wasm://wasm/width-46564f1703c21aa4.wasm-00db601a:wasm-function[399]:0x316d0)\r\n    at width-46564f1703c21aa4.wasm._RNCNvNtCsdbbrUESbhuj_3std9panicking13panic_handler0B5_ (wasm://wasm/width-46564f1703c21aa4.wasm-00db601a:wasm-function[396]:0x313e0)\r\n    at width-46564f1703c21aa4.wasm._RINvNtNtCsdbbrUESbhuj_3std3sys9backtrace26___rust_end_short_backtraceNCNvNtB6_9panicking13panic_handler0zEB6_ (wasm://wasm/width-46564f1703c21aa4.wasm-00db601a:wasm-function[395]:0x3137a)\r\n    at width-46564f1703c21aa4.wasm._RNvCs6dWlJzLIJ2Z_7___rustc17rust_begin_unwind (wasm://wasm/width-46564f1703c21aa4.wasm-00db601a:wasm-function[416]:0x33f07)\r\n    at width-46564f1703c21aa4.wasm._RNvNtCszmZzrkA6DC_4core9panicking9panic_fmt (wasm://wasm/width-46564f1703c21aa4.wasm-00db601a:wasm-function[544]:0x3ccc4)\r\n    at width-46564f1703c21aa4.wasm._RNvNtNtCszmZzrkA6DC_4core9panicking11panic_const24panic_const_add_overflow (wasm://wasm/width-46564f1703c21aa4.wasm-00db601a:wasm-function[595]:0x40d00)\r\n    at width-46564f1703c21aa4.wasm._RNvCs3zks0nr44Z3_10axiom_core18plan_static_memory (wasm://wasm/width-46564f1703c21aa4.wasm-00db601a:wasm-function[367]:0x2fcce)\r\n\r\nNode.js v26.15.1\r\nerror: test failed, to rerun pass `-p axiom-core --test width`\n\nCaused by:\n  process didn't exit successfully: `node ../../scripts/run_wasm_test.mjs C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\target\\wasm32-unknown-unknown\\debug\\build\\axiom-core/46564f1703c21aa4\\out\\width-46564f1703c21aa4.wasm` (exit code: 1)\nnote: test exited abnormally; to see the full output pass --no-capture to the harness.\n",
+      "status": "fail"
+    },
+    "final-actionlint": {
+      "command": "go run github.com/rhysd/actionlint/cmd/actionlint@v1.7.9 .github/workflows/release-matrix.yml",
+      "cwd": ".",
+      "exit": 0,
+      "combined_output": "",
+      "status": "pass"
+    },
+    "final-audit": {
+      "command": "python .astra/audit.py final",
+      "cwd": ".",
+      "exit": 0,
+      "combined_output": "{\r\n  \"linux\": true,\r\n  \"native\": true,\r\n  \"native-check-clippy\": true,\r\n  \"wasm-build\": true,\r\n  \"wasm-tests\": true,\r\n  \"sdk-tests\": true,\r\n  \"sdk-noEmit\": true,\r\n  \"locked-installs\": true,\r\n  \"parity\": true,\r\n  \"publish-dependencies\": true,\r\n  \"secret-scan\": true\r\n}\r\n",
+      "status": "pass"
+    },
+    "final-diff-base": {
+      "command": "git diff --check e789d6b",
+      "cwd": ".",
+      "exit": 0,
+      "combined_output": "warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it\n",
+      "status": "pass"
+    },
+    "final-diff": {
+      "command": "git diff --check",
+      "cwd": ".",
+      "exit": 0,
+      "combined_output": "warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it\n",
+      "status": "pass"
+    },
+    "final-history": {
+      "command": "go run github.com/zricethezav/gitleaks/v8@v8.24.3 git --redact=100 --no-banner .",
+      "cwd": ".",
+      "exit": 0,
+      "combined_output": "3:20PM INF 22 commits scanned.\n3:20PM INF scanned ~76521 bytes (76.52 KB) in 82.5ms\n3:20PM INF no leaks found\n",
+      "status": "pass"
+    },
+    "final-node-ver": {
+      "command": "npx.cmd --yes --package=node@22 node -v",
+      "cwd": ".",
+      "exit": 0,
+      "combined_output": "v22.24.0\r\n",
+      "status": "pass"
+    },
+    "final-node22": {
+      "command": "npx.cmd --yes --package=node@22 node --test sdk/ts/dist/tests/sdk.test.js",
+      "cwd": ".",
+      "exit": 0,
+      "combined_output": "TAP version 13\n# Subtest: reuses non-overlapping buffers on coral-edgetpu with zero spill\nok 1 - reuses non-overlapping buffers on coral-edgetpu with zero spill\n  ---\n  duration_ms: 0.6013\n  type: 'test'\n  ...\n# Subtest: spills overlapping tensors exceeding coral-edgetpu 8 MiB SRAM\nok 2 - spills overlapping tensors exceeding coral-edgetpu 8 MiB SRAM\n  ---\n  duration_ms: 0.0938\n  type: 'test'\n  ...\n# Subtest: validates DMA alignment and receipt guard\nok 3 - validates DMA alignment and receipt guard\n  ---\n  duration_ms: 0.8095\n  type: 'test'\n  ...\n1..3\n# tests 3\n# suites 0\n# pass 3\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 67.1122\n",
+      "status": "pass"
+    },
+    "final-parity-0": {
+      "command": "cargo build --release -p axiom-cli",
+      "cwd": ".",
+      "exit": 0,
+      "seconds": 0.86,
+      "combined_output": "    Blocking waiting for file lock on package cache\n    Blocking waiting for file lock on package cache\n    Blocking waiting for file lock on shared package cache\n   Compiling axiom-proof v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-proof)\n   Compiling axiom-core v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-core)\n   Compiling axiom-cli v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-cli)\n    Finished `release` profile [optimized] target(s) in 0.81s\n",
+      "status": "pass"
+    },
+    "final-parity-1": {
+      "command": "node scripts/verify_parity.mjs",
+      "cwd": ".",
+      "exit": 0,
+      "seconds": 0.109,
+      "combined_output": "[parity OK] coral-edgetpu -> proof_fnv1a=000efbcfd82f86b3 peak=7340032B reused=2\n[parity OK] amd-xdna2 -> proof_fnv1a=fe21fe8ada0933eb peak=11534336B reused=3\n[parity OK] cloud-tpu -> proof_fnv1a=9fb2a701b28f23b2 peak=11534336B reused=3\n",
+      "status": "pass"
+    },
+    "final-parity22": {
+      "command": "npx.cmd --yes --package=node@22 node scripts/verify_parity.mjs",
+      "cwd": ".",
+      "exit": 0,
+      "combined_output": "[parity OK] coral-edgetpu -> proof_fnv1a=000efbcfd82f86b3 peak=7340032B reused=2\n[parity OK] amd-xdna2 -> proof_fnv1a=fe21fe8ada0933eb peak=11534336B reused=3\n[parity OK] cloud-tpu -> proof_fnv1a=9fb2a701b28f23b2 peak=11534336B reused=3\n",
+      "status": "pass"
+    },
+    "final-python": {
+      "command": "python -m unittest discover -s tests -v",
+      "cwd": ".",
+      "exit": 0,
+      "combined_output": "test_binary_is_checkout_relative (test_script_paths.ScriptPathsTest.test_binary_is_checkout_relative) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 1 test in 0.041s\r\n\r\nOK\r\n",
+      "status": "pass"
+    },
+    "final-release": {
+      "command": "cargo test --release -p axiom-core --test width",
+      "cwd": ".",
+      "exit": 0,
+      "combined_output": "   Compiling axiom-core v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-core)\n    Finished `release` profile [optimized] target(s) in 0.31s\n     Running tests\\width.rs (target\\release\\build\\axiom-core/99382791b33a1eb7\\out\\width-99382791b33a1eb7.exe)\n\nrunning 5 tests\ntest cloud_budgets_follow_pointer_width ... ok\ntest alignment_cannot_wrap_into_an_occupied_buffer ... ok\ntest verification_rejects_an_unrepresentable_end ... ok\ntest spill_cost_counts_the_full_inclusive_lifetime ... ok\ntest partition_ceiling_for_large_aligned_sizes ... ok\n\ntest result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n",
+      "status": "pass"
+    },
+    "final-rust-0": {
+      "command": "cargo check --workspace",
+      "cwd": ".",
+      "exit": 0,
+      "seconds": 0.297,
+      "combined_output": "    Checking axiom-core v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-core)\n    Checking axiom-pjrt v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-pjrt)\n    Checking axiom-ffi v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-ffi)\n    Checking axiom-cli v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-cli)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.26s\n",
+      "status": "pass"
+    },
+    "final-rust-1": {
+      "command": "cargo test --workspace",
+      "cwd": ".",
+      "exit": 0,
+      "seconds": 0.375,
+      "combined_output": "    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.02s\n     Running unittests src\\main.rs (target\\debug\\build\\axiom-cli/c3d4061af23929c3\\out\\axiom_lab-c3d4061af23929c3.exe)\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n     Running unittests src\\lib.rs (target\\debug\\build\\axiom-core/6e3c86672a8201b3\\out\\axiom_core-6e3c86672a8201b3.exe)\n\nrunning 5 tests\ntest tests::reuses_non_overlapping_buffers_and_verifies ... ok\ntest v3::tests::v3_spills_overlapping_tensors_exceeding_coral_sram ... ok\ntest tests::spills_oversized_tensors_to_fit_coral_sram ... ok\ntest v3::tests::v3_reuses_non_overlapping_buffers_with_zero_spill ... ok\ntest v3::tests::v3_cloud_tpu_handles_16gib_on_32bit_and_64bit ... ok\n\ntest result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n     Running tests\\width.rs (target\\debug\\build\\axiom-core/fa01e5051bbb731f\\out\\width-fa01e5051bbb731f.exe)\n\nrunning 5 tests\ntest alignment_cannot_wrap_into_an_occupied_buffer ... ok\ntest partition_ceiling_for_large_aligned_sizes ... ok\ntest cloud_budgets_follow_pointer_width ... ok\ntest spill_cost_counts_the_full_inclusive_lifetime ... ok\ntest verification_rejects_an_unrepresentable_end ... ok\n\ntest result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n     Running unittests src\\lib.rs (target\\debug\\build\\axiom-ffi/fd1066336249ec6f\\out\\axiom_ffi-fd1066336249ec6f.exe)\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n     Running unittests src\\lib.rs (target\\debug\\build\\axiom-pjrt/be20b602d435ac50\\out\\axiom_pjrt-be20b602d435ac50.exe)\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n     Running unittests src\\lib.rs (target\\debug\\build\\axiom-proof/9ae2b41859ac9d97\\out\\axiom_proof-9ae2b41859ac9d97.exe)\n\nrunning 1 test\ntest tests::matches_nist_abc_vector ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n   Doc-tests axiom_core\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n   Doc-tests axiom_ffi\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n   Doc-tests axiom_pjrt\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n   Doc-tests axiom_proof\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n",
+      "status": "pass"
+    },
+    "final-rust-2": {
+      "command": "cargo clippy --workspace --all-targets -- -D warnings",
+      "cwd": ".",
+      "exit": 0,
+      "seconds": 0.234,
+      "combined_output": "    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.11s\n",
+      "status": "pass"
+    },
+    "final-rust-3": {
+      "command": "cargo check --workspace --target wasm32-unknown-unknown",
+      "cwd": ".",
+      "exit": 0,
+      "seconds": 0.188,
+      "combined_output": "    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.14s\n",
+      "status": "pass"
+    },
+    "final-rust-4": {
+      "command": "cargo build --release --target wasm32-unknown-unknown",
+      "cwd": ".",
+      "exit": 0,
+      "seconds": 0.672,
+      "combined_output": "   Compiling axiom-core v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-core)\n   Compiling axiom-proof v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-proof)\n   Compiling axiom-pjrt v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-pjrt)\n   Compiling axiom-cli v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-cli)\n   Compiling axiom-ffi v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-ffi)\n    Finished `release` profile [optimized] target(s) in 0.62s\n",
+      "status": "pass"
+    },
+    "final-rust-ver": {
+      "command": "rustc -Vv",
+      "cwd": ".",
+      "exit": 0,
+      "combined_output": "rustc 1.100.1 (20ddd0171 2026-11-25)\nbinary: rustc\ncommit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf\ncommit-date: 2026-11-25\nhost: x86_64-pc-windows-gnullvm\nrelease: 1.100.1\nLLVM version: 23.1.5\n",
+      "status": "pass"
+    },
+    "final-sdk": {
+      "command": "npm.cmd --prefix sdk/ts test",
+      "cwd": ".",
+      "exit": 0,
+      "combined_output": "\n> @hardonian/axiom-edge-sdk@3.0.0 test\n> tsc -p tsconfig.json && node --test dist/tests/sdk.test.js\n\n✔ reuses non-overlapping buffers on coral-edgetpu with zero spill (0.4983ms)\n✔ spills overlapping tensors exceeding coral-edgetpu 8 MiB SRAM (0.0627ms)\n✔ validates DMA alignment and receipt guard (0.0742ms)\nℹ tests 3\nℹ suites 0\nℹ pass 3\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 54.4527\n",
+      "status": "pass"
+    },
+    "final-targets": {
+      "command": "rustup target list --installed",
+      "cwd": ".",
+      "exit": 0,
+      "combined_output": "wasm32-unknown-unknown\nwasm32-wasip2\nx86_64-pc-windows-gnullvm\n",
+      "status": "pass"
+    },
+    "final-ts-0": {
+      "command": "npm.cmd ci --no-audit --no-fund",
+      "cwd": "sdk/ts",
+      "exit": 0,
+      "seconds": 1.578,
+      "combined_output": "\nadded 4 packages in 1s\n",
+      "status": "pass"
+    },
+    "final-ts-1": {
+      "command": "npm.cmd ls @types/node typescript",
+      "cwd": "sdk/ts",
+      "exit": 0,
+      "seconds": 0.688,
+      "combined_output": "@hardonian/axiom-edge-sdk@3.0.0 C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\sdk\\ts\n├── @types/node@22.20.8\n└── typescript@7.1.2\n\n",
+      "status": "pass"
+    },
+    "final-ts-2": {
+      "command": "npx.cmd --no-install tsc --showConfig",
+      "cwd": "sdk/ts",
+      "exit": 0,
+      "seconds": 0.875,
+      "combined_output": "{\n    \"compilerOptions\": {\n        \"declaration\": true,\n        \"exactOptionalPropertyTypes\": true,\n        \"module\": \"nodenext\",\n        \"moduleResolution\": \"nodenext\",\n        \"noImplicitAny\": true,\n        \"noUncheckedIndexedAccess\": true,\n        \"outDir\": \"./dist\",\n        \"skipLibCheck\": true,\n        \"strict\": true,\n        \"strictNullChecks\": true,\n        \"target\": \"es2022\",\n        \"types\": [\n            \"node\"\n        ],\n        \"moduleDetection\": \"force\"\n    },\n    \"files\": [\n        \"./src/index.ts\",\n        \"./src/planner.ts\",\n        \"./src/types.ts\",\n        \"./tests/sdk.test.ts\"\n    ],\n    \"include\": [\n        \"src/**/*.ts\",\n        \"tests/**/*.ts\"\n    ],\n    \"exclude\": [\n        \"C:/Users/scott/GitHub/axiom-edge-lab-astra/sdk/ts/dist\"\n    ]\n}",
+      "status": "pass"
+    },
+    "final-ts-3": {
+      "command": "npx.cmd --no-install tsc --noEmit",
+      "cwd": "sdk/ts",
+      "exit": 0,
+      "seconds": 0.843,
+      "combined_output": "",
+      "status": "pass"
+    },
+    "final-ts-4": {
+      "command": "npx.cmd --no-install tsc -p tsconfig.json",
+      "cwd": "sdk/ts",
+      "exit": 0,
+      "seconds": 0.953,
+      "combined_output": "",
+      "status": "pass"
+    },
+    "final-ts-5": {
+      "command": "node --test dist/tests/sdk.test.js",
+      "cwd": "sdk/ts",
+      "exit": 0,
+      "seconds": 0.11,
+      "combined_output": "✔ reuses non-overlapping buffers on coral-edgetpu with zero spill (0.5623ms)\n✔ spills overlapping tensors exceeding coral-edgetpu 8 MiB SRAM (0.0767ms)\n✔ validates DMA alignment and receipt guard (0.0917ms)\nℹ tests 3\nℹ suites 0\nℹ pass 3\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 60.36\n",
+      "status": "pass"
+    },
+    "final-wasm-runner": {
+      "command": "cargo test -p axiom-core --target wasm32-unknown-unknown --tests",
+      "env": {
+        "CARGO_TARGET_WASM32_UNKNOWN_UNKNOWN_RUNNER": "node ../../scripts/run_wasm_test.mjs"
+      },
+      "cwd": ".",
+      "exit": 0,
+      "combined_output": "   Compiling axiom-core v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-core)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.94s\n     Running unittests src\\lib.rs (target\\wasm32-unknown-unknown\\debug\\build\\axiom-core/bcf702ca6b5f9482\\out\\axiom_core-bcf702ca6b5f9482.wasm)\nC:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\target\\wasm32-unknown-unknown\\debug\\build\\axiom-core/bcf702ca6b5f9482\\out\\axiom_core-bcf702ca6b5f9482.wasm returned 0\n     Running tests\\width.rs (target\\wasm32-unknown-unknown\\debug\\build\\axiom-core/46564f1703c21aa4\\out\\width-46564f1703c21aa4.wasm)\nC:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\target\\wasm32-unknown-unknown\\debug\\build\\axiom-core/46564f1703c21aa4\\out\\width-46564f1703c21aa4.wasm returned 0\n",
+      "status": "pass"
+    },
+    "final-wasm22": {
+      "command": "npx.cmd --yes --package=node@22 cargo test -p axiom-core --target wasm32-unknown-unknown --tests",
+      "cwd": ".",
+      "exit": 0,
+      "combined_output": "   Compiling axiom-core v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-core)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.70s\n     Running unittests src\\lib.rs (target\\wasm32-unknown-unknown\\debug\\build\\axiom-core/bcf702ca6b5f9482\\out\\axiom_core-bcf702ca6b5f9482.wasm)\nC:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\target\\wasm32-unknown-unknown\\debug\\build\\axiom-core/bcf702ca6b5f9482\\out\\axiom_core-bcf702ca6b5f9482.wasm returned 0\n     Running tests\\width.rs (target\\wasm32-unknown-unknown\\debug\\build\\axiom-core/46564f1703c21aa4\\out\\width-46564f1703c21aa4.wasm)\nC:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\target\\wasm32-unknown-unknown\\debug\\build\\axiom-core/46564f1703c21aa4\\out\\width-46564f1703c21aa4.wasm returned 0\n",
+      "status": "pass",
+      "env": {
+        "CARGO_TARGET_WASM32_UNKNOWN_UNKNOWN_RUNNER": "node ../../scripts/run_wasm_test.mjs"
+      }
+    },
+    "history": {
+      "command": "go run github.com/zricethezav/gitleaks/v8@v8.24.3 git --redact=100 --no-banner .",
+      "cwd": ".",
+      "exit": 0,
+      "combined_output": "go: downloading github.com/zricethezav/gitleaks/v8 v8.24.3\ngo: downloading github.com/rs/zerolog v1.33.0\ngo: downloading github.com/gitleaks/go-gitdiff v0.9.1\ngo: downloading github.com/fatih/semgroup v1.2.0\ngo: downloading github.com/spf13/cobra v1.9.1\ngo: downloading github.com/spf13/viper v1.19.0\ngo: downloading github.com/BobuSumisu/aho-corasick v1.0.3\ngo: downloading golang.org/x/exp v0.0.0-20250218142911-aa4b98e5adaa\ngo: downloading github.com/h2non/filetype v1.1.3\ngo: downloading github.com/charmbracelet/lipgloss v0.5.0\ngo: downloading github.com/spf13/cast v1.7.1\ngo: downloading github.com/sagikazarmark/slog-shim v0.1.0\ngo: downloading github.com/magiconair/properties v1.8.9\ngo: downloading github.com/fsnotify/fsnotify v1.8.0\ngo: downloading dario.cat/mergo v1.0.1\ngo: downloading golang.org/x/crypto v0.32.0\ngo: downloading github.com/lucasb-eyer/go-colorful v1.2.0\ngo: downloading github.com/mattn/go-runewidth v0.0.14\ngo: downloading github.com/muesli/reflow v0.2.1-0.20210115123740-9e1d0d53df68\ngo: downloading github.com/muesli/termenv v0.15.1\ngo: downloading github.com/rivo/uniseg v0.2.0\n3:19PM INF 21 commits scanned.\n3:19PM INF scanned ~72671 bytes (72.67 KB) in 77.2ms\n3:19PM INF no leaks found\n",
+      "status": "pass"
+    },
+    "interim-clippy": {
+      "command": "cargo clippy --workspace --all-targets -- -D warnings",
+      "cwd": ".",
+      "exit": 0,
+      "combined_output": "    Checking axiom-core v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-core)\n    Checking axiom-proof v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-proof)\n    Checking axiom-cli v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-cli)\n    Checking axiom-pjrt v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-pjrt)\n    Checking axiom-ffi v0.1.0 (C:\\Users\\scott\\GitHub\\axiom-edge-lab-astra\\crates\\axiom-ffi)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.54s\n",
+      "status": "pass"
+    },
+    "setup-lock": {
+      "command": "npm.cmd --prefix .astra/lock install --package-lock-only --no-audit --no-fund",
+      "cwd": ".",
+      "exit": 0,
+      "combined_output": "\nup to date in 1s\n",
+      "status": "pass"
+    },
+    "final-head-scan": {
+      "command": "go run github.com/zricethezav/gitleaks/v8@v8.24.3 git --redact=100 --no-banner .",
+      "cwd": ".",
+      "exit": 0,
+      "status": "pass",
+      "combined_output": "3:21PM INF 22 commits scanned.\n3:21PM INF scanned ~91581 bytes (91.58 KB) in 82.6ms\n3:21PM INF no leaks found\n"
+    }
+  }
+}

@@ -2,3 +2,5 @@
 **/__pycache__/
 *.pyc
 .env
+/sdk/ts/dist/
+/sdk/ts/node_modules/
