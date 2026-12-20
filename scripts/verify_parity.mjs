@@ -3,9 +3,9 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import { planLivenessV3 } from "../sdk/ts/dist/src/index.js";
 
-const bin = fs.existsSync("target/release/axiom-lab")
-  ? "target/release/axiom-lab"
-  : "target/release/axiom-cli";
+const suffix = process.platform === "win32" ? ".exe" : "";
+const lab = `target/release/axiom-lab${suffix}`;
+const bin = fs.existsSync(lab) ? lab : `target/release/axiom-cli${suffix}`;
 
 const sizes = [5242880, 2097152, 4194304, 1048576, 6291456];
 const payload = JSON.stringify({ tensors: sizes.map((bytes, i) => ({ id: `t${i}`, bytes })) });
@@ -26,6 +26,7 @@ for (const target of ["coral-edgetpu", "amd-xdna2", "cloud-tpu"]) {
 
   assert.equal(BigInt(rust.peak_sram_bytes), ts.peakSramBytes, `${target}: peak_sram_bytes mismatch`);
   assert.equal(BigInt(rust.spill_bytes), ts.spillBytes, `${target}: spill_bytes mismatch`);
+  assert.equal(BigInt(rust.min_partitions), ts.minPartitions, `${target}: min_partitions mismatch`);
   assert.equal(rust.reused_buffers, ts.reusedBuffers, `${target}: reused_buffers mismatch`);
   assert.equal(rust.fits_in_sram, ts.fitsInSram, `${target}: fits_in_sram mismatch`);
   assert.equal(rust.proof_fnv1a, ts.proofFnv1aHex, `${target}: FNV-1a proof hash mismatch`);

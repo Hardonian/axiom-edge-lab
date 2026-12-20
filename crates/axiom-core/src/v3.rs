@@ -169,12 +169,10 @@ pub fn plan_liveness_v3(
         i += 1;
     }
 
-    let min_partitions = if target.sram_bytes == 0 || naive_total == 0 {
-        1
-    } else if spill_bytes == 0 {
+    let min_partitions = if target.sram_bytes == 0 || naive_total == 0 || spill_bytes == 0 {
         1
     } else {
-        (naive_total.saturating_add(target.sram_bytes - 1)) / target.sram_bytes
+        naive_total.div_ceil(target.sram_bytes)
     };
 
     PlanReportV3 {

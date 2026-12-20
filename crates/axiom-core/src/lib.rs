@@ -37,10 +37,15 @@ impl MemoryPlan {
     pub fn slice(&self) -> &[Allocation] { &self.allocations[..self.len] }
     pub fn verify(&self, target: TargetProfile) -> Result<(), VerifyError> {
         let allocs = self.slice();
-        for (i, a) in allocs.iter().enumerate() {
+        for a in allocs {
             let eff_align = if a.align > target.dma_align { a.align } else { target.dma_align };
             if a.offset % eff_align != 0 { return Err(VerifyError::Misaligned(a.id)); }
-            if a.offset.saturating_add(a.size) > target.sram_bytes { return Err(VerifyError::OutOfBounds(a.id)); }
+            if a.offset.checked_add(a.size).is_none_or(|end| end > target.sram_bytes) {
+                return Err(VerifyError::OutOfBounds(a.id));
+            }
+        }
+        // Validate both ends before using them in overlap comparisons.
+        for (i, a) in allocs.iter().enumerate() {
             for b in &allocs[i + 1..] {
                 if a.birth <= b.death && b.birth <= a.death && a.offset < b.offset + b.size && b.offset < a.offset + a.size {
                     return Err(VerifyError::AliasingOverlap(a.id, b.id));
@@ -75,7 +80,8 @@ pub fn plan_static_memory(specs: &[TensorSpec], target: TargetProfile) -> Result
         let eff_align = if s.align > target.dma_align { s.align } else { target.dma_align };
         let mut cand = 0usize;
         loop {
-            cand = (cand + eff_align - 1) & !(eff_align - 1);
+            cand = cand.checked_next_multiple_of(eff_align)
+                .ok_or(PlanError::ExceedsSram { required: usize::MAX, limit: target.sram_bytes })?;
             let cand_end = cand.checked_add(s.size).ok_or(PlanError::ExceedsSram { required: usize::MAX, limit: target.sram_bytes })?;
             let mut bumped = false;
             for p in &allocations[..placed] {
@@ -112,8 +118,9 @@ pub fn plan_with_spill(specs: &[TensorSpec], target: TargetProfile) -> Result<Sp
             Err(PlanError::ExceedsSram { .. }) if active_len > 0 => {
                 let mut victim = 0usize;
                 let mut max_cost: u128 = 0;
-                for i in 0..active_len {
-                    let cost = (active[i].size as u128) * ((active[i].death - active[i].birth + 1) as u128);
+                for (i, tensor) in active[..active_len].iter().enumerate() {
+                    let lifetime = u128::from(tensor.death - tensor.birth) + 1;
+                    let cost = (tensor.size as u128) * lifetime;
                     if cost >= max_cost { max_cost = cost; victim = i; }
                 }
                 spilled_ids[spilled_len] = active[victim].id;

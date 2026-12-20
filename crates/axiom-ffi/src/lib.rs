@@ -22,6 +22,10 @@ pub struct CAxiomReceipt {
     pub receipt_hex: [u8; 65],
 }
 
+/// # Safety
+/// For a valid count, non-null `tensors` must point to `count` initialized
+/// elements and non-null `out` must be writable for one disjoint receipt.
+/// Both pointers must be aligned and valid for the duration of the call.
 #[no_mangle]
 pub unsafe extern "C" fn axiom_plan_and_prove(
     target_id: u32,
