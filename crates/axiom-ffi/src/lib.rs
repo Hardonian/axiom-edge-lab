@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 use axiom_core::{
     plan_static_memory, TensorSpec, MAX_TENSORS, TARGET_AMD_XDNA2, TARGET_CLOUD_TPU,
     TARGET_CORAL_EDGETPU,
