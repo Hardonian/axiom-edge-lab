@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 //! Axiom Edge Lab v3.0.0 — Zero-heap (#![no_std], wasm32-safe) liveness-aware
 //! SRAM buffer-reuse allocator, DMA aligner, and deterministic FNV-1a proof engine.
 

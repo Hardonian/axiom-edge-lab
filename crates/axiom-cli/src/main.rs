@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 use std::io::{self, Read};
 use axiom_core::{plan_static_memory, plan_with_spill, TensorSpec, TARGET_AMD_XDNA2, TARGET_CLOUD_TPU, TARGET_CORAL_EDGETPU};
 use axiom_proof::{to_hex, Sha256};

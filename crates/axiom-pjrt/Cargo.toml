@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 [package]
 name = "axiom-pjrt"
 version = "0.1.0"
